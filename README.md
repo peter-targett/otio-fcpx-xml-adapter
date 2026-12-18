@@ -1,7 +1,6 @@
 # OpenTimelineIO FCPXML Adapter
-[![Build Status](https://github.com/OpenTimelineIO/otio-fcpx-xml-adapter/actions/workflows/ci.yaml/badge.svg)](https://github.com/OpenTimelineIO/otio-fcpx-xml-adapter/actions/workflows/ci.yaml)
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2FOpenTimelineIO%2Fotio-fcpx-xml-adapter%2Fmain%2F.github%2Fworkflows%2Fci.yaml&query=%24.jobs%5B%22test-plugin%22%5D.strategy.matrix%5B%22otio-version%22%5D&label=OpenTimelineIO)
-![Dynamic YAML Badge](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2FOpenTimelineIO%2Fotio-fcpx-xml-adapter%2Fmain%2F.github%2Fworkflows%2Fci.yaml&query=%24.jobs%5B%22test-plugin%22%5D.strategy.matrix%5B%22python-version%22%5D&label=Python)
+
+This is a **fork** of the official OpenTimelineIO FCPXML Adapter.
 
 The `FCPXML` adapter is part of OpenTimelineIO's contributor adapter plugins.
 
@@ -16,9 +15,15 @@ For more information on the FCPXML format please check the links in the [referen
 
 ---
 
+## Commercial Solution
+
+If you're looking for a rock-solid commercial solution for FCPXML, have a look at [FCPXMLKit](https://fcp.cafe/latenite/#fcpxmlkit).
+
+---
+
 ## Maintainer
 
-The OpenTimelineIO FCPXML Adapter is now maintained by [Chris Hocking](https://github.com/latenitefilms) at [LateNite](https://fcp.cafe/latenite/).
+This OpenTimelineIO FCPXML Adapter **fork** is maintained by [Chris Hocking](https://github.com/latenitefilms) at [LateNite](https://fcp.cafe/latenite/).
 
 Chris runs [FCP Cafe](https://fcp.cafe) - the ultimate nerd community for Final Cut Pro editors and developers.
 
@@ -175,19 +180,29 @@ You can read [Demystifying Final Cut Pro XMLs by Philip Hodgetts and Gregory Cla
 
 ---
 
-### What other FCPXML Tools Exist swift-daw-file-tools
+### What other FCPXML Tools Exist?
 
-[Steffan Andrews](https://github.com/orchetect) has created an amazing Swift Framework called [swift-daw-file-tools](https://github.com/orchetect/swift-daw-file-tools), which can read and process FCPXML.
+If you're looking for a rock-solid commercial solution for FCPXML, have a look at [FCPXMLKit](https://fcp.cafe/latenite/#fcpxmlkit).
 
-[SwiftSecuencia](https://github.com/intrusive-memory/SwiftSecuencia) provides a type-safe, Swift-native API for creating and exporting media timelines. Build timelines programmatically and export to professional formats for Final Cut Pro, audio production, and more.
+Alternatively...
 
-[Pipeline Neo](https://github.com/TheAcharya/pipeline-neo) is modern Swift 6 framework for working with Final Cut Pro's FCPXML with full concurrency support and SwiftTimecode integration. Pipeline Neo is a spiritual successor to the original [Pipeline](https://github.com/reuelk/pipeline), modernised for Swift 6.0 and contemporary development practices.
+#### SwiftFCPXML
 
-Pipeline Neo provides a comprehensive API for parsing, creating, and manipulating FCPXML files with advanced timecode operations, async/await patterns, and robust error handling. Built with Swift 6.0 and targeting macOS 12+, it offers type-safe operations, comprehensive test coverage, and seamless integration with SwiftTimecode for professional video editing workflows.
+Created by [Steffan Andrews](https://github.com/orchetect), SwiftFCPXML is a Swift library for efficiently parsing and extracting timeline events from FCPXML (Final Cut Pro XML) files, with limited authoring support. It focuses on two main areas: reading and authoring FCPXML using a fast, lightweight data model that wraps the XML objects, and reasoning on FCPXML data to extract information such as timeline events and markers. The library is currently macOS-only, a limitation of Apple's XMLDocument API, and is under active development, with substantial (though not complete) coverage of the FCPXML DTD.
 
-Pipeline Neo's codebase is derived from [swift-daw-file-tools](https://github.com/orchetect/swift-daw-file-tools) and [SwiftSecuencia](https://github.com/intrusive-memory/SwiftSecuencia). The project now includes an experimental CLI tool for testing and expanding Pipeline Neo's functionality.
+You can learn more about [SwiftFCPXML](https://github.com/orchetect/swift-fcpxml).
 
-This codebase is developed using AI agents.
+#### SwiftSecuencia
+
+SwiftSecuencia provides a type-safe, Swift-native API for creating and exporting media timelines. Build timelines programmatically and export to professional formats for Final Cut Pro, audio production, and more.
+
+You can learn more about [SwiftSecuencia](https://github.com/intrusive-memory/SwiftSecuencia).
+
+#### OpenFCPXMLKit
+
+OpenFCPXMLKit is a modern Swift 6 framework for working with Final Cut Pro's FCPXML, offering full concurrency support, SwiftTimecode integration, and [XLKit](https://github.com/TheAcharya/XLKit) integration for Excel/PDF reporting. It provides a type-safe API for parsing, creating, and manipulating FCPXML using async/await, and targets macOS 26+ and iOS 26+. The project is currently experimental, developed using AI agents, and covers most core FCPXML attributes with room for future expansion.
+
+You can learn more about [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit).
 
 ---
 
@@ -235,7 +250,7 @@ Nothing in the license file or this project grants any right to use Pixar or any
 
 ---
 
-## Contributions
+# Contributions
 
 If you want to contribute to the project, please read the [Contributing website](https://opentimelineio.readthedocs.io/en/latest/tutorials/contributing.html).
 
@@ -243,6 +258,6 @@ Please also read up on [testing your code](https://github.com/OpenTimelineIO/oti
 
 ---
 
-## Contact
+## OpenTimelineIO
 
 For more information, please visit the [OpenTimelineIO website](https://opentimeline.io) or join our [Discussion Forum](https://lists.aswf.io/g/otio-discussion).
